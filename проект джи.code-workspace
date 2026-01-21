@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"path": "../../../../Downloads/Telegram Desktop/Xamid/Xamid"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "Xamid"
+	}
+}
